@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: vupigame-app
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: APP_URL
+        sync: false
+      - key: DEMO_MODE
+        value: "false"
+      - key: DB_PATH
+        value: /var/data/vupigame.db
+    disk:
+      name: vupigame-data
+      mountPath: /var/data
+      sizeGB: 1
+  - type: worker
+    name: vupigame-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: APP_URL
+        sync: false

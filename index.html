@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>VUPIGAME</title><script src="https://telegram.org/js/telegram-web-app.js"></script><link rel="stylesheet" href="/static/style.css"></head>
+<body><div class="app">
+<header><div class="brand"><div class="logo">V</div><div><b>VUPIGAME</b><small>PLAY · UPGRADE · COLLECT</small></div></div><div class="avatar">★</div></header>
+<section class="hero"><div class="eyebrow">ТВОЯ ИГРОВАЯ КОЛЛЕКЦИЯ</div><h1>Играй.<br><span>Улучшай.</span><br>Собирай.</h1><p>Открывай виртуальные подарки и создавай свою коллекцию.</p><div class="balance"><small>ТВОЙ БАЛАНС</small><strong id="coins">—</strong><em>◆ DEMO COINS</em></div></section>
+<nav><button class="active" data-tab="games">Игры</button><button data-tab="inventory">Коллекция</button><button data-tab="rating">Рейтинг</button></nav>
+<main id="games" class="panel"><div class="section-title"><div><small>ВЫБИРАЙ РЕЖИМ</small><h2>Игровая зона</h2></div><span class="tag">DEMO</span></div>
+<div class="game-grid"><article class="game-card featured"><div class="art">🎁</div><div><small>ПОПУЛЯРНОЕ</small><h3>Открытие кейса</h3><p>Испытай удачу и найди редкий подарок.</p><button onclick="openCase()">Открыть · 100 ◆</button></div></article>
+<article class="game-card"><div class="art">⬆️</div><div><small>РИСК И НАГРАДА</small><h3>Upgrade</h3><p>Улучши подарок из коллекции.</p><button onclick="showInventory()">Перейти</button></div></article>
+<article class="game-card"><div class="art">🎯</div><div><small>ЕЖЕДНЕВНО</small><h3>Бонус дня</h3><p>Забирай 250 демо-монет раз в сутки.</p><button onclick="daily()">Получить бонус</button></div></article></div>
+<div id="result" class="result hidden"></div></main>
+<main id="inventory" class="panel hidden"><div class="section-title"><div><small>ТВОИ НАХОДКИ</small><h2>Коллекция</h2></div></div><div id="items" class="items"></div></main>
+<main id="rating" class="panel hidden"><div class="section-title"><div><small>ЛУЧШИЕ ИГРОКИ</small><h2>Рейтинг</h2></div></div><div id="leaders" class="items"></div></main>
+<footer>VUPIGAME <span>Все игровые монеты виртуальные</span></footer></div><script src="/static/app.js"></script></body></html>
